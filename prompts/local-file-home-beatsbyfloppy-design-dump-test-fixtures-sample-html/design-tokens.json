@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "sourceUrl": "file:///home/beatsbyfloppy/design-dump/test/fixtures/sample.html",
+    "extractedAt": "2026-07-28T18:43:07.273Z",
+    "generator": "designdump"
+  },
+  "colors": {
+    "palette": {
+      "primary": [
+        {
+          "hex": "#1e293b",
+          "rgb": "rgb(30, 41, 59)",
+          "name": "Very Dark Blue"
+        },
+        {
+          "hex": "#0f172a",
+          "rgb": "rgb(15, 23, 42)",
+          "name": "Very Dark Blue"
+        }
+      ],
+      "secondary": [
+        {
+          "hex": "#2563eb",
+          "rgb": "rgb(37, 99, 235)",
+          "name": "Vibrant Blue"
+        },
+        {
+          "hex": "#1d4ed8",
+          "rgb": "rgb(29, 78, 216)",
+          "name": "Vibrant Blue"
+        }
+      ],
+      "neutral": [
+        {
+          "hex": "#000000",
+          "rgb": "rgb(0, 0, 0)",
+          "name": "Deep Black / Dark Gray"
+        },
+        {
+          "hex": "#ffffff",
+          "rgb": "rgb(255, 255, 255)",
+          "name": "Pure White / Off-White"
+        },
+        {
+          "hex": "#f8fafc",
+          "rgb": "rgb(248, 250, 252)",
+          "name": "Very Light Blue"
+        }
+      ],
+      "semantic": [
+        {
+          "hex": "#0f172a",
+          "rgb": "rgb(15, 23, 42)",
+          "name": "Very Dark Blue"
+        }
+      ]
+    },
+    "allObserved": [
+      {
+        "hex": "#000000",
+        "rgb": "rgb(0, 0, 0)",
+        "name": "Deep Black / Dark Gray",
+        "roles": [
+          "text",
+          "accent"
+        ]
+      },
+      {
+        "hex": "#1e293b",
+        "rgb": "rgb(30, 41, 59)",
+        "name": "Very Dark Blue",
+        "roles": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#ffffff",
+        "rgb": "rgb(255, 255, 255)",
+        "name": "Pure White / Off-White",
+        "roles": [
+          "background",
+          "text"
+        ]
+      },
+      {
+        "hex": "#f8fafc",
+        "rgb": "rgb(248, 250, 252)",
+        "name": "Very Light Blue",
+        "roles": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#0f172a",
+        "rgb": "rgb(15, 23, 42)",
+        "name": "Very Dark Blue",
+        "roles": [
+          "text"
+        ]
+      },
+      {
+        "hex": "#2563eb",
+        "rgb": "rgb(37, 99, 235)",
+        "name": "Vibrant Blue",
+        "roles": [
+          "background"
+        ]
+      },
+      {
+        "hex": "#1d4ed8",
+        "rgb": "rgb(29, 78, 216)",
+        "name": "Vibrant Blue",
+        "roles": [
+          "border"
+        ]
+      }
+    ]
+  },
+  "typography": {
+    "families": [
+      "Inter"
+    ],
+    "scale": {
+      "headings": {
+        "h1": {
+          "fontFamily": "Inter, sans-serif",
+          "fontWeight": "700",
+          "fontSize": "32px",
+          "lineHeight": "1.20",
+          "letterSpacing": "0px"
+        }
+      },
+      "body": {
+        "fontFamily": "Inter, sans-serif",
+        "fontWeight": "400",
+        "fontSize": "16px",
+        "lineHeight": "1.50",
+        "letterSpacing": "0px"
+      },
+      "caption": {
+        "fontFamily": "Inter, sans-serif",
+        "fontWeight": "400",
+        "fontSize": "12px",
+        "lineHeight": "1.4",
+        "letterSpacing": "0px"
+      }
+    }
+  },
+  "spacing": {
+    "scale": [
+      "8px",
+      "12px",
+      "16px",
+      "24px",
+      "32px"
+    ],
+    "detectedRaw": [
+      "8px",
+      "12px",
+      "16px",
+      "21px",
+      "24px",
+      "32px"
+    ]
+  },
+  "layout": {
+    "maxContentWidth": "1424px",
+    "breakpoints": [
+      "375px",
+      "768px",
+      "1440px"
+    ]
+  },
+  "components": {
+    "button": {
+      "selector": "button",
+      "tagName": "button",
+      "borderRadius": "8px",
+      "boxShadow": "rgba(0, 0, 0, 0.1) 0px 4px 6px -1px",
+      "borderWidth": "1px",
+      "borderColor": "rgb(29, 78, 216)",
+      "backgroundColor": "rgb(37, 99, 235)",
+      "color": "rgb(255, 255, 255)",
+      "padding": "12px 24px 12px 24px",
+      "fontSize": "13.3333px",
+      "fontWeight": "400"
+    },
+    "input": null,
+    "card": {
+      "selector": ".card",
+      "tagName": "div",
+      "borderRadius": "12px",
+      "boxShadow": "none",
+      "borderWidth": "0px",
+      "borderColor": "rgb(30, 41, 59)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "color": "rgb(30, 41, 59)",
+      "padding": "32px 32px 32px 32px",
+      "fontSize": "16px",
+      "fontWeight": "400"
+    }
+  },
+  "assets": {
+    "logo": "https://example.com/logo.png",
+    "favicon": "https://example.com/favicon.ico"
+  }
+}

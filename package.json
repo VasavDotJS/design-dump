@@ -1,0 +1,32 @@
+{
+  "name": "designdump",
+  "version": "1.0.0",
+  "description": "Extract webpage visual design tokens into human-readable style guides and machine-readable JSON tokens.",
+  "type": "module",
+  "bin": {
+    "designdump": "./bin/designdump.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node ./bin/designdump.js",
+    "test": "PLAYWRIGHT_BROWSERS_PATH=/tmp/ms-playwright vitest run"
+  },
+  "keywords": [
+    "design-tokens",
+    "style-guide",
+    "cli",
+    "playwright",
+    "design-system",
+    "web-scraping"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "colord": "^2.9.3",
+    "commander": "^12.1.0",
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8"
+  }
+}
